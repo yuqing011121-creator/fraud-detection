@@ -4,7 +4,8 @@
 
 ## 数据
 
-- 来源: 课程"Case study/Data Lab"提供的 `Fraud_Data` + `IpAddress_to_Country` 两张表
+- 来源: 课程"Case study/Data Lab"提供的 `Fraud_Data` + `IpAddress_to_Country` 两张表(本项目从公开镜像 `github.com/jkvalentine/Fraud_Detection` 获取原始CSV)
+- 规模: `Fraud_Data.csv` 151,112条首次交易记录,11列,欺诈占比9.36%；`IpAddress_to_Country.csv` 138,846条IP区间记录
 - 使用前请自行获取数据并放至 `data/`(数据文件不纳入版本控制)
 
 ## 任务
